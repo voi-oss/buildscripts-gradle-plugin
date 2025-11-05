@@ -41,7 +41,7 @@ Object getValue(String propertyName, boolean ignoreEmpty = false) {
 }
 
 group = 'io.voiapp.android'
-version = '0.8.9'
+version = '0.9.0'
 
 publishing {
     repositories {
